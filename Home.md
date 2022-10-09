@@ -14,3 +14,7 @@ Technical details regarding implementation of the mod can found on the pages in 
 ### Building the mod
 See [Building the mod](https://github.com/athrane/bassebombecraft/wiki/Building-the-mod)
 for information about how the mod is built using Gradle and GitHub pipelines.
+
+## Releasing the mod
+See [Releasing the mod](https://github.com/athrane/bassebombecraft/wiki/Releasing-the-mod)
+for information about release activities in order to create a release of the mod.
