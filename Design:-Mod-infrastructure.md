@@ -17,6 +17,11 @@ The proxy implementation for the server side is `mm.server.proxy.ServerProxy`.
 
 TODO: Determine if sided class loading works and document it.
 
+classDiagram
+DefaultProxy --|> Proxy
+
+
+
 
 
 
