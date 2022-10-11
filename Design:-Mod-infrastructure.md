@@ -20,6 +20,7 @@ TODO: Determine if sided class loading works and document it.
 # Analytics
 
 The package `mm.util.analytics` contains functionality for analytics.
+
 The interface `Analytics` defines an interface for collection and posting of analytics.
 The class `DefaultAnalytics` implements the analytics interface and supports usage of Goggle analytics.
 
